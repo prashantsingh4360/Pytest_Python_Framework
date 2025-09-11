@@ -6,7 +6,7 @@ from selenium.webdriver.common.by import By
 from pyTestDemo.utils_BaseClass import utilsBaseClass
 
 
-class child():
+class test_child():
     driver = webdriver.Chrome()
 
     driver.get("https://rahulshettyacademy.com/angularpractice/")
